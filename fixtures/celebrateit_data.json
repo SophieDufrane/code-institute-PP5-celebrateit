@@ -1,0 +1,1526 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$8GtZovqQQPuKDhBrSZaBr9$PrHGrat0BQWnj2u2RKqFOqHlBcDCzfaaawAfEenw4UM=",
+    "last_login": "2025-08-10T07:01:12.189Z",
+    "is_superuser": true,
+    "username": "dufra",
+    "first_name": "Sophie",
+    "last_name": "Delray",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-04-25T17:12:00Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$4RqGyQDB9oiyvcd5UF0RSn$Y+y/gX83ksjSJwOj6h1JNzc7lfvZwwRibrQ1rEByTZU=",
+    "last_login": "2025-06-11T14:21:10.058Z",
+    "is_superuser": false,
+    "username": "alice",
+    "first_name": "Alice",
+    "last_name": "Johnson",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-04-29T07:37:00Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$WOBOpDVr32YH43QUDWEXfq$fU+n4RcAEQQf/mNDgl1skkDgsJVnAQXu6Gn67sh/8tM=",
+    "last_login": "2025-06-11T14:25:46.286Z",
+    "is_superuser": false,
+    "username": "bob",
+    "first_name": "Robert",
+    "last_name": "Smith",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-04-29T07:38:41Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$afP1xYL3CMmndZdiwSISDR$hiD8ADmeWVB7uAq+otKlRbpq+bKNhTSZOZU9Z2bpDbE=",
+    "last_login": "2025-06-11T14:31:37.203Z",
+    "is_superuser": false,
+    "username": "charlie",
+    "first_name": "Charlie",
+    "last_name": "Brown",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-04-29T07:39:15Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$BJOGxcdkQgJeNrXX7yNEtU$+iv9bE741pIs95lKdQ2qguHFgipzGgD1nj1vCX5Jos8=",
+    "last_login": "2025-06-09T12:40:58.960Z",
+    "is_superuser": false,
+    "username": "diana",
+    "first_name": "Diana",
+    "last_name": "Evans",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-04-29T07:39:47Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$AfsK1X844t4IN6F8gFdFcs$X3NctGTyZe/gYiq+VsPsdBwFJf3cTuqH7XK8zu7QgyQ=",
+    "last_login": "2025-06-12T16:36:02.372Z",
+    "is_superuser": false,
+    "username": "leo",
+    "first_name": "Leo",
+    "last_name": "Martins",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-05-17T16:44:46Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$o1QfgA0SD3f1IIdB53YLrK$d+1kEZ06bA0OmWxwUsGUd1XShmUKxMclo66KLWw36+o=",
+    "last_login": "2025-06-11T08:41:52.225Z",
+    "is_superuser": false,
+    "username": "magiclulu",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-06-11T08:21:21.128Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$yhkzD7O2MZSTNvdaIVNI0p$q4ljyE1fzjFh53o9I5hyarqy+P0aNNfiLijJLbiGixg=",
+    "last_login": "2025-06-11T14:20:34.934Z",
+    "is_superuser": false,
+    "username": "jdoe",
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-06-11T13:35:20Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$Gjrw6Axj7ycuPXh3NcXVFU$qPFzJ4zUIrFgXfbzNQn+eREEaX7a+C3OWWoPhW9Kcnc=",
+    "last_login": "2025-06-22T00:26:57.498Z",
+    "is_superuser": false,
+    "username": "Nutzer123",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-06-22T00:26:24.821Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$y2XUQlGLeKbjYgRi9ou3lE$pAbBSzmSGnkhrx3KZdFZBRrHkJTGb1TF/BktAfF62Xs=",
+    "last_login": "2025-08-10T07:19:28.059Z",
+    "is_superuser": false,
+    "username": "mark",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-08-10T07:01:29.932Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$8TWAPaj7dgnJfMvs7izN7x$KPIQp6gpieK0gSomuZeXCwCiAv2Uw5+FOTpLh2/zLuU=",
+    "last_login": "2025-08-11T00:28:31.758Z",
+    "is_superuser": false,
+    "username": "assessor",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-08-11T00:28:17.375Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sites.site",
+  "fields": {
+    "domain": "example.com",
+    "name": "example.com"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "dufra"
+    ],
+    "department": 5,
+    "created_at": "2025-04-25T17:12:01.022Z",
+    "updated_at": "2025-05-26T11:57:23.418Z",
+    "presentation": "Championing people-first culture and leading HR initiatives with purpose.",
+    "image": "media/images/sophie_gkjsev"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "department": 2,
+    "created_at": "2025-04-29T07:37:01.260Z",
+    "updated_at": "2025-05-26T19:17:33.489Z",
+    "presentation": "Operations enthusiast with over a decade of experience optimizing workflows and supporting cross-functional collaboration. Passionate about turning strategic goals into actionable plans, and building brand stories that connect across teams. Always learning, always improving",
+    "image": "media/images/alice_p9pkhs"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "bob"
+    ],
+    "department": 1,
+    "created_at": "2025-04-29T07:38:41.577Z",
+    "updated_at": "2025-05-18T13:57:46.334Z",
+    "presentation": "Enthusiastic about scalable solutions and clean code.",
+    "image": "media/images/bob_o6wfeh"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "charlie"
+    ],
+    "department": 5,
+    "created_at": "2025-04-29T07:39:16.182Z",
+    "updated_at": "2025-05-30T07:14:56.561Z",
+    "presentation": "Dedicated to creating a culture of collaboration.",
+    "image": "media/images/charlie_bdlkhi"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "department": 4,
+    "created_at": "2025-04-29T07:39:47.767Z",
+    "updated_at": "2025-06-04T17:17:46.216Z",
+    "presentation": "Passionate about building streamlined systems and empowering teams to work smarter. I thrive on turning complex challenges into efficient, scalable solutions that drive meaningful results across the organization.",
+    "image": "media/images/diana_q0iaa1"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "leo"
+    ],
+    "department": 3,
+    "created_at": "2025-05-17T16:44:47.282Z",
+    "updated_at": "2025-06-11T14:31:03.389Z",
+    "presentation": "I’m driven by curiosity and always looking for smarter ways to connect with users. With a background in sales and a love for clean, intuitive experiences, I enjoy turning feedback into real improvements that make a difference.",
+    "image": "media/images/leo_vzzxlh"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 36,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "department": null,
+    "created_at": "2025-06-11T08:21:21.367Z",
+    "updated_at": "2025-06-11T14:12:58.642Z",
+    "presentation": "J'suis super bien dans ske ch'fais et vazy fais péter des recognitions et j'ten file aussi.",
+    "image": "media/images/Screenshot_2025-06-11_103012_g7zxnn"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 37,
+  "fields": {
+    "user": [
+      "jdoe"
+    ],
+    "department": 1,
+    "created_at": "2025-06-11T13:35:21.783Z",
+    "updated_at": "2025-06-11T14:12:43.408Z",
+    "presentation": "Experienced full-stack developer with a passion for scalable web applications, agile teamwork, and continuous learning. Loves mentoring junior devs and exploring new technologies.",
+    "image": "media/images/john_ysadys"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 38,
+  "fields": {
+    "user": [
+      "Nutzer123"
+    ],
+    "department": null,
+    "created_at": "2025-06-22T00:26:25.073Z",
+    "updated_at": "2025-06-22T00:26:25.073Z",
+    "presentation": "",
+    "image": ""
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 39,
+  "fields": {
+    "user": [
+      "mark"
+    ],
+    "department": null,
+    "created_at": "2025-08-10T07:01:30.181Z",
+    "updated_at": "2025-08-10T07:02:11.373Z",
+    "presentation": "I like working in corporate finance.",
+    "image": "media/images/mark_qncsid"
+  }
+},
+{
+  "model": "profiles.userprofile",
+  "pk": 40,
+  "fields": {
+    "user": [
+      "assessor"
+    ],
+    "department": null,
+    "created_at": "2025-08-11T00:28:17.611Z",
+    "updated_at": "2025-08-11T00:28:17.611Z",
+    "presentation": "",
+    "image": ""
+  }
+},
+{
+  "model": "department.department",
+  "pk": 1,
+  "fields": {
+    "name": "Engineering",
+    "code": "ENG",
+    "icon": "media/images/ENG_qp2psp_icz4zr"
+  }
+},
+{
+  "model": "department.department",
+  "pk": 2,
+  "fields": {
+    "name": "Marketing",
+    "code": "MKT",
+    "icon": "media/images/MKT_cojgxe_cu3b4a"
+  }
+},
+{
+  "model": "department.department",
+  "pk": 3,
+  "fields": {
+    "name": "Sales",
+    "code": "SLS",
+    "icon": "media/images/SALES_b1clas_vawnqm"
+  }
+},
+{
+  "model": "department.department",
+  "pk": 4,
+  "fields": {
+    "name": "Operations",
+    "code": "OPS",
+    "icon": "media/images/OPS_lg2qwl_e9yw2g"
+  }
+},
+{
+  "model": "department.department",
+  "pk": 5,
+  "fields": {
+    "name": "Human Resources",
+    "code": "HR",
+    "icon": "media/images/HR_davxqt_c5gzaz"
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "created_at": "2025-04-26T10:00:00Z",
+    "updated_at": "2025-04-26T10:00:00Z",
+    "title": "Celebrating Innovation",
+    "content": "Alice introduced a fantastic new approach that boosted our marketing team's productivity. Her creativity and initiative are truly inspiring.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "bob"
+    ],
+    "created_at": "2025-04-27T11:00:00Z",
+    "updated_at": "2025-04-27T11:00:00Z",
+    "title": "Engineering Excellence",
+    "content": "Bob demonstrated outstanding problem-solving skills by refactoring a key module, significantly improving system performance and stability.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "charlie"
+    ],
+    "created_at": "2025-04-28T09:30:00Z",
+    "updated_at": "2025-04-28T09:30:00Z",
+    "title": "Team Spirit Recognition",
+    "content": "Charlie brought incredible energy to the HR offsite, making sure everyone felt heard and involved in the strategic discussions.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "created_at": "2025-04-28T14:45:00Z",
+    "updated_at": "2025-04-28T14:45:00Z",
+    "title": "Operations Optimization",
+    "content": "Diana streamlined our procurement process, leading to faster vendor deliveries and reduced costs across departments.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "created_at": "2025-04-29T08:15:00Z",
+    "updated_at": "2025-04-29T08:15:00Z",
+    "title": "Marketing Success Story",
+    "content": "Alice's leadership on the latest campaign brought record-breaking engagement, showing her strategic thinking and creative leadership.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "dufra"
+    ],
+    "created_at": "2025-04-27T13:00:00Z",
+    "updated_at": "2025-04-27T13:00:00Z",
+    "title": "Leadership in Action",
+    "content": "Sophie guided the team with exceptional empathy and decisiveness during a critical transition period, earning respect across the organization.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "created_at": "2025-04-29T07:00:00Z",
+    "updated_at": "2025-04-29T07:00:00Z",
+    "title": "Operational Breakthrough",
+    "content": "Thanks to Diana's new scheduling system, our service department saw a 20% increase in efficiency last month!",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "bob"
+    ],
+    "created_at": "2025-04-29T10:30:00Z",
+    "updated_at": "2025-04-29T10:30:00Z",
+    "title": "Technical Achievement",
+    "content": "Bob implemented a robust CI/CD pipeline that has drastically improved our deployment process, reducing errors and deployment time.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "charlie"
+    ],
+    "created_at": "2025-04-28T16:30:00Z",
+    "updated_at": "2025-05-29T14:45:46.472Z",
+    "title": "People First Initiatives!",
+    "content": "Charlie launched a new wellness initiative that has already improved employee engagement and satisfaction metrics within HR.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 23,
+  "fields": {
+    "user": [
+      "dufra"
+    ],
+    "created_at": "2025-05-01T13:00:04.898Z",
+    "updated_at": "2025-05-26T11:56:33.321Z",
+    "title": "A Big Thanks to the Product Team",
+    "content": "I just want to give a huge shoutout to the entire product team for pulling off last week’s feature launch.\r\nFrom the initial brainstorming to the final deployment, your collaboration, flexibility, and creative problem-solving made a big difference.\r\nI especially appreciated how the team handled last-minute feedback and still managed to stay calm, positive, and focused.\r\nIt’s a real pleasure working alongside such dedicated people. Let’s keep this momentum going — you’re all amazing!",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 37,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "created_at": "2025-05-09T15:18:35.315Z",
+    "updated_at": "2025-05-18T17:55:53.822Z",
+    "title": "Customer Support – Always Going the Extra Mile",
+    "content": "A big shoutout to our Customer Support team for their constant dedication. Whether it's solving tricky cases or staying late to ensure users are satisfied, your commitment doesn’t go unnoticed. You truly embody what customer care should be all about!",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 42,
+  "fields": {
+    "user": [
+      "leo"
+    ],
+    "created_at": "2025-05-17T17:32:20.630Z",
+    "updated_at": "2025-05-18T06:49:49.377Z",
+    "title": "Celebrating a Month of Team Resilience UPDATE",
+    "content": "This past month, the entire team has demonstrated incredible resilience in the face of tight deadlines, shifting priorities, and unforeseen challenges. From last-minute presentation prep to collaborating across time zones, each member contributed their expertise with dedication and focus.\r\nYour consistent communication, mutual support, and flexibility made it possible to deliver results without compromising quality.\r\nKeep pushing boundaries — it’s your teamwork that drives real impact.",
+    "image": "media/images/conceptual-good-team-business-with-wooden-blocks-with-wooden-human-figures_1_cp99ss"
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 46,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "created_at": "2025-05-21T11:15:56.197Z",
+    "updated_at": "2025-05-26T16:51:45.416Z",
+    "title": "Shoutout to the Logistics Dream Team!",
+    "content": "I just wanted to take a moment to recognise the incredible work of our Logistics Team during last week’s unexpected supplier crisis. We were hit with a major delay from our freight partner just days before the product launch. Instead of panicking (okay, maybe a little panic), the team rallied together, worked extended hours, and coordinated like absolute pros across different time zones to reroute deliveries.\r\n\r\nSpecial shoutout to James for finding a last-minute warehouse slot in Amsterdam, and to Fatima for negotiating an earlier customs release—both of which literally saved the launch. Your professionalism, hustle, and commitment to keeping things moving were so inspiring.\r\n\r\nThis kind of effort often goes unnoticed because everything \"just works,\" but I see you. We all do. Thank you for being the calm in the chaos and turning a disaster into a win. Proud to be on this team with you all! 🙌",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 48,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "created_at": "2025-05-23T15:18:41.618Z",
+    "updated_at": "2025-05-26T19:14:18.941Z",
+    "title": "Great Energy During Sprint Review!",
+    "content": "Just wanted to highlight the overall energy and focus during this week’s sprint review. Everyone came prepared, shared honest feedback, and kept things constructive. It made the session smooth and productive. Let’s keep that momentum going!",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 95,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "created_at": "2025-06-11T08:29:02.338Z",
+    "updated_at": "2025-06-11T08:29:02.338Z",
+    "title": "Recognize ça toi-même",
+    "content": "Je sais pas trop quoi recognizer mais en tout cas ça marche du feu de dieu. Ca envoie du lourd ce site.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 98,
+  "fields": {
+    "user": [
+      "jdoe"
+    ],
+    "created_at": "2025-06-11T13:50:51.344Z",
+    "updated_at": "2025-06-11T13:50:51.344Z",
+    "title": "Celebrating Engineering Wins",
+    "content": "I just want to take a moment to recognize the entire engineering team for their relentless dedication throughout Q2. The bug backlog has been cleared, deployment pipelines have been stabilized, and customer issues are down 60%. You’ve each played a critical role in driving us forward. Keep building, iterating, and supporting each other — the results speak for themselves.",
+    "image": "media/images/together_rqfn5l"
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 99,
+  "fields": {
+    "user": [
+      "jdoe"
+    ],
+    "created_at": "2025-06-11T13:51:13.589Z",
+    "updated_at": "2025-06-11T13:51:13.589Z",
+    "title": "Engineering Team: You Rock!",
+    "content": "From late-night patching to sprint planning wizardry, the engineering team has truly set the bar high. Your collaboration and problem-solving mindset are unmatched, and I feel lucky to work alongside such driven individuals. Here’s to building not just great software, but a team that trusts and thrives together.",
+    "image": ""
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 101,
+  "fields": {
+    "user": [
+      "assessor"
+    ],
+    "created_at": "2025-08-11T00:28:51.557Z",
+    "updated_at": "2025-08-11T00:28:51.557Z",
+    "title": "test",
+    "content": "test",
+    "image": "media/images/default_image_htsuni"
+  }
+},
+{
+  "model": "tags.tag",
+  "pk": 1,
+  "fields": {
+    "name": "Leadership",
+    "slug": "leadership",
+    "color": "#300E82"
+  }
+},
+{
+  "model": "tags.tag",
+  "pk": 2,
+  "fields": {
+    "name": "Teamwork",
+    "slug": "teamwork",
+    "color": "#586BBE"
+  }
+},
+{
+  "model": "tags.tag",
+  "pk": 3,
+  "fields": {
+    "name": "Innovation",
+    "slug": "innovation",
+    "color": "#9B6B82"
+  }
+},
+{
+  "model": "tags.tag",
+  "pk": 4,
+  "fields": {
+    "name": "Customer Focus",
+    "slug": "customer-focus",
+    "color": "#DECD62"
+  }
+},
+{
+  "model": "tags.tag",
+  "pk": 5,
+  "fields": {
+    "name": "Collaboration",
+    "slug": "collaboration",
+    "color": "#484848"
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 1,
+  "fields": {
+    "nominator": [
+      "alice"
+    ],
+    "nominee": [
+      "diana"
+    ],
+    "created_at": "2025-04-28T09:00:00Z",
+    "updated_at": "2025-04-28T09:00:00Z",
+    "title": "Driving Innovation Forward",
+    "content": "Diana consistently challenges the status quo and brings new ideas to the table. Her latest process improvements have significantly optimized our workflows, making a real impact across departments.",
+    "tag": 3
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 2,
+  "fields": {
+    "nominator": [
+      "charlie"
+    ],
+    "nominee": [
+      "bob"
+    ],
+    "created_at": "2025-04-28T10:00:00Z",
+    "updated_at": "2025-04-28T10:00:00Z",
+    "title": "Outstanding Technical Leadership",
+    "content": "Bob’s mentorship and technical leadership during our last sprint helped junior engineers level up dramatically. His patience, expertise, and positive attitude made a real difference to the team's success.",
+    "tag": 1
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 3,
+  "fields": {
+    "nominator": [
+      "diana"
+    ],
+    "nominee": [
+      "charlie"
+    ],
+    "created_at": "2025-04-28T11:30:00Z",
+    "updated_at": "2025-05-26T16:46:03.975Z",
+    "title": "Championing Collaboration",
+    "content": "Charlie fostered a true culture of trust and openness in HR, ensuring every voice was heard during our quarterly review. Their leadership has strengthened team morale significantly.",
+    "tag": 5
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 4,
+  "fields": {
+    "nominator": [
+      "dufra"
+    ],
+    "nominee": [
+      "alice"
+    ],
+    "created_at": "2025-04-28T13:00:00Z",
+    "updated_at": "2025-04-28T13:00:00Z",
+    "title": "Creative Campaign Excellence",
+    "content": "Alice designed and led an incredibly creative marketing campaign that increased brand visibility by 30% over the last quarter. Her innovation and strategic thinking were key to its success.",
+    "tag": 3
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 5,
+  "fields": {
+    "nominator": [
+      "bob"
+    ],
+    "nominee": [
+      "dufra"
+    ],
+    "created_at": "2025-04-28T14:00:00Z",
+    "updated_at": "2025-04-28T14:00:00Z",
+    "title": "Exceptional Support and Guidance",
+    "content": "Sophie’s steady leadership and support ensured a smooth transition during our reorganization. Her commitment to a people-first approach truly made a challenging time much easier.",
+    "tag": 1
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 6,
+  "fields": {
+    "nominator": [
+      "alice"
+    ],
+    "nominee": [
+      "charlie"
+    ],
+    "created_at": "2025-04-28T15:00:00Z",
+    "updated_at": "2025-05-18T17:56:40.724Z",
+    "title": "Customer-Centric HR Initiatives",
+    "content": "Charlie launched an internal campaign that put employee feedback at the center of HR initiatives. His dedication to creating a better experience for everyone is inspiring.",
+    "tag": 4
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 7,
+  "fields": {
+    "nominator": [
+      "charlie"
+    ],
+    "nominee": [
+      "diana"
+    ],
+    "created_at": "2025-04-28T16:00:00Z",
+    "updated_at": "2025-04-28T16:00:00Z",
+    "title": "Operational Brilliance",
+    "content": "Diana’s improvements to the scheduling system led to a measurable increase in operational efficiency. Her ability to pinpoint challenges and solve them quickly is invaluable.",
+    "tag": 2
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 9,
+  "fields": {
+    "nominator": [
+      "dufra"
+    ],
+    "nominee": [
+      "bob"
+    ],
+    "created_at": "2025-04-28T18:00:00Z",
+    "updated_at": "2025-04-28T18:00:00Z",
+    "title": "Reliable Engineering Expertise",
+    "content": "Bob consistently delivers high-quality solutions, anticipating potential roadblocks and proposing proactive alternatives. His professionalism and technical skills set a high bar.",
+    "tag": 1
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 10,
+  "fields": {
+    "nominator": [
+      "bob"
+    ],
+    "nominee": [
+      "dufra"
+    ],
+    "created_at": "2025-04-28T19:00:00Z",
+    "updated_at": "2025-04-28T19:00:00Z",
+    "title": "Leading Through Change",
+    "content": "Sophie’s transparency and optimism during the reorganization helped ease anxiety and maintain productivity across the teams. Her leadership was truly appreciated by all.",
+    "tag": 1
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 17,
+  "fields": {
+    "nominator": [
+      "leo"
+    ],
+    "nominee": [
+      "charlie"
+    ],
+    "created_at": "2025-05-17T17:15:58.128Z",
+    "updated_at": "2025-05-17T17:15:58.128Z",
+    "title": "Going the Extra Mile for Our Clients",
+    "content": "I want to recognize the effort that went into turning a potentially negative customer experience into a moment of trust and satisfaction.\r\nDespite tight timelines and difficult constraints, you took ownership, communicated proactively, and ensured the client felt heard every step of the way.\r\nYour commitment to going above and beyond truly reflects our value of customer focus and strengthens our client relationships.",
+    "tag": 4
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 19,
+  "fields": {
+    "nominator": [
+      "alice"
+    ],
+    "nominee": [
+      "diana"
+    ],
+    "created_at": "2025-05-23T15:29:49.276Z",
+    "updated_at": "2025-05-26T18:29:11.670Z",
+    "title": "Collaborating Like a Pro!",
+    "content": "Huge kudos to Diana from Operations for her outstanding collaboration during this week’s rollout. She was proactive in catching potential blockers, coordinated seamlessly with multiple teams, and stayed positive under pressure. It made a real difference — couldn’t have done it without you!",
+    "tag": 2
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 20,
+  "fields": {
+    "nominator": [
+      "charlie"
+    ],
+    "nominee": [
+      "dufra"
+    ],
+    "created_at": "2025-05-24T16:50:41.219Z",
+    "updated_at": "2025-05-28T17:31:45.438Z",
+    "title": "Streamlining Onboarding with Innovation",
+    "content": "Charlie has completely reimagined our onboarding process, introducing new tools and templates that make the experience smoother for both new hires and managers. His innovative approach reduced manual work and helped new employees feel welcome and informed from day one. HR processes don’t always get the spotlight, but this one definitely deserves it!",
+    "tag": 4
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 83,
+  "fields": {
+    "nominator": [
+      "magiclulu"
+    ],
+    "nominee": [
+      "dufra"
+    ],
+    "created_at": "2025-06-11T08:27:32.344Z",
+    "updated_at": "2025-06-11T08:27:32.344Z",
+    "title": "Ca roule ou bien",
+    "content": "Moi ch'trouve que Mum il a trop bien stylé son site test et ça mérite bien une p'tite recognition de derrière les fagots",
+    "tag": 1
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 86,
+  "fields": {
+    "nominator": [
+      "jdoe"
+    ],
+    "nominee": [
+      "bob"
+    ],
+    "created_at": "2025-06-11T14:04:25.427Z",
+    "updated_at": "2025-06-11T14:04:25.427Z",
+    "title": "Engineering Innovation in Action",
+    "content": "Robert consistently brings fresh thinking into our engineering discussions, and his recent proposal for modular deployment architecture has already improved our release process. His innovative mindset is contagious, and it pushes us all to think beyond constraints. This nomination is long overdue — well done, Robert.",
+    "tag": 3
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 87,
+  "fields": {
+    "nominator": [
+      "jdoe"
+    ],
+    "nominee": [
+      "magiclulu"
+    ],
+    "created_at": "2025-06-11T14:08:34.614Z",
+    "updated_at": "2025-06-11T14:08:34.614Z",
+    "title": "Bug Hunter Extraordinaire",
+    "content": "For bravely venturing into every corner of the app, clicking all the buttons (even the ones not meant to be clicked), and turning testing into a full-on performance art. Thanks for your sharp eye, contagious laughter, and for proving that even bugs can be fun when Magic Lulu’s on the case!",
+    "tag": 4
+  }
+},
+{
+  "model": "nominations.nomination",
+  "pk": 89,
+  "fields": {
+    "nominator": [
+      "assessor"
+    ],
+    "nominee": [
+      "dufra"
+    ],
+    "created_at": "2025-08-11T00:29:25.230Z",
+    "updated_at": "2025-08-11T00:29:25.231Z",
+    "title": "test",
+    "content": "test",
+    "tag": 3
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 20,
+  "fields": {
+    "user": [
+      "dufra"
+    ],
+    "post": 37,
+    "nomination": null,
+    "created_at": "2025-05-16T16:04:07.044Z",
+    "updated_at": "2025-06-11T14:24:22.490Z",
+    "content": "Your dedication really sets the tone for the whole team. Big thanks for always going above and beyond!"
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 24,
+  "fields": {
+    "user": [
+      "leo"
+    ],
+    "post": 10,
+    "nomination": null,
+    "created_at": "2025-05-18T06:49:24.908Z",
+    "updated_at": "2025-06-11T14:29:24.902Z",
+    "content": "Solid work, Bob — that pipeline upgrade made a huge difference. Smooth deployments = happy devs!"
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 28,
+  "fields": {
+    "user": [
+      "bob"
+    ],
+    "post": 46,
+    "nomination": null,
+    "created_at": "2025-05-21T11:17:17.672Z",
+    "updated_at": "2025-06-11T14:26:16.504Z",
+    "content": "Love seeing this recognition, Diana — completely agree! We were on standby waiting for those materials, and the fact that everything arrived in time for integration was a huge relief. Logistics truly saved the day. Hats off to the team!"
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 29,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "post": 48,
+    "nomination": null,
+    "created_at": "2025-05-24T16:11:35.684Z",
+    "updated_at": "2025-05-24T16:11:35.684Z",
+    "content": "Totally agree — the vibe was on point! Really appreciated how everyone stayed focused and open. Let’s keep raising the bar!"
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 34,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "post": 7,
+    "nomination": null,
+    "created_at": "2025-05-25T11:04:58.633Z",
+    "updated_at": "2025-05-25T11:04:58.633Z",
+    "content": "Brilliant work, Alice! The campaign was spot-on – we’re already seeing the ripple effects on our client calls. Your creativity really set this one apart."
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 70,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 48,
+    "nomination": null,
+    "created_at": "2025-06-11T08:21:55.815Z",
+    "updated_at": "2025-06-11T08:21:55.815Z",
+    "content": "oh waaaaaah trop d'la balle"
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 71,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 46,
+    "nomination": null,
+    "created_at": "2025-06-11T08:22:18.607Z",
+    "updated_at": "2025-06-11T13:21:19.689Z",
+    "content": "mais non? c'est ouf de malade ça Madame Evans. Il a l'air sympa James, il habite à Amsterdam aussi?"
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 72,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 42,
+    "nomination": null,
+    "created_at": "2025-06-11T08:23:28.139Z",
+    "updated_at": "2025-06-11T08:23:28.139Z",
+    "content": "j'en rêvais, Leo Martins l'a fait"
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 73,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 10,
+    "nomination": null,
+    "created_at": "2025-06-11T08:32:15.762Z",
+    "updated_at": "2025-06-11T08:32:15.762Z",
+    "content": "Sacré Bob. T'es un winner Bob!"
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 75,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 95,
+    "nomination": null,
+    "created_at": "2025-06-11T13:22:28.423Z",
+    "updated_at": "2025-06-11T13:22:28.423Z",
+    "content": "Je  vais mettre un commentaire sur mon propre truc tiens."
+  }
+},
+{
+  "model": "comments.comment",
+  "pk": 76,
+  "fields": {
+    "user": [
+      "jdoe"
+    ],
+    "post": 42,
+    "nomination": null,
+    "created_at": "2025-06-11T13:53:58.833Z",
+    "updated_at": "2025-06-11T13:53:58.833Z",
+    "content": "Really well said — it’s been a tough month, but everyone pulled together. Proud to be part of a team that supports each other no matter what. Let’s keep it up!"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 97,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "post": 23,
+    "nomination": null,
+    "created_at": "2025-05-15T19:42:31.858Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 109,
+  "fields": {
+    "user": [
+      "dufra"
+    ],
+    "post": 37,
+    "nomination": null,
+    "created_at": "2025-05-17T15:44:51.570Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 117,
+  "fields": {
+    "user": [
+      "leo"
+    ],
+    "post": 10,
+    "nomination": null,
+    "created_at": "2025-05-18T06:49:16.913Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 121,
+  "fields": {
+    "user": [
+      "leo"
+    ],
+    "post": 9,
+    "nomination": null,
+    "created_at": "2025-05-18T06:52:45.892Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 135,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "post": 42,
+    "nomination": null,
+    "created_at": "2025-05-21T06:08:21.963Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 144,
+  "fields": {
+    "user": [
+      "bob"
+    ],
+    "post": 48,
+    "nomination": null,
+    "created_at": "2025-05-24T17:28:04.248Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 152,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "post": 37,
+    "nomination": null,
+    "created_at": "2025-05-25T11:03:15.432Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 153,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "post": 7,
+    "nomination": null,
+    "created_at": "2025-05-25T11:04:18.525Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 155,
+  "fields": {
+    "user": [
+      "leo"
+    ],
+    "post": 37,
+    "nomination": null,
+    "created_at": "2025-05-25T14:58:23.253Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 156,
+  "fields": {
+    "user": [
+      "leo"
+    ],
+    "post": 48,
+    "nomination": null,
+    "created_at": "2025-05-25T14:58:26.925Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 158,
+  "fields": {
+    "user": [
+      "dufra"
+    ],
+    "post": 48,
+    "nomination": null,
+    "created_at": "2025-05-25T18:10:18.209Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 164,
+  "fields": {
+    "user": [
+      "dufra"
+    ],
+    "post": 46,
+    "nomination": null,
+    "created_at": "2025-05-26T11:52:59.630Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 168,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "post": 42,
+    "nomination": null,
+    "created_at": "2025-05-26T15:25:20.984Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 171,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "post": 46,
+    "nomination": null,
+    "created_at": "2025-05-26T19:11:42.057Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 173,
+  "fields": {
+    "user": [
+      "charlie"
+    ],
+    "post": 48,
+    "nomination": null,
+    "created_at": "2025-05-29T14:48:17.587Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 215,
+  "fields": {
+    "user": [
+      "diana"
+    ],
+    "post": 48,
+    "nomination": null,
+    "created_at": "2025-06-08T18:38:38.644Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 219,
+  "fields": {
+    "user": [
+      "leo"
+    ],
+    "post": 7,
+    "nomination": null,
+    "created_at": "2025-06-08T19:24:20.867Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 224,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 46,
+    "nomination": null,
+    "created_at": "2025-06-11T08:21:38.770Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 225,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 10,
+    "nomination": null,
+    "created_at": "2025-06-11T08:31:56.186Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 226,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 48,
+    "nomination": null,
+    "created_at": "2025-06-11T08:42:04.113Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 227,
+  "fields": {
+    "user": [
+      "jdoe"
+    ],
+    "post": 95,
+    "nomination": null,
+    "created_at": "2025-06-11T13:41:12.110Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 228,
+  "fields": {
+    "user": [
+      "jdoe"
+    ],
+    "post": 48,
+    "nomination": null,
+    "created_at": "2025-06-11T13:41:14.862Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 230,
+  "fields": {
+    "user": [
+      "jdoe"
+    ],
+    "post": 42,
+    "nomination": null,
+    "created_at": "2025-06-11T13:41:20.735Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 231,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 99,
+    "nomination": null,
+    "created_at": "2025-06-11T14:03:31.777Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 232,
+  "fields": {
+    "user": [
+      "magiclulu"
+    ],
+    "post": 98,
+    "nomination": null,
+    "created_at": "2025-06-11T14:03:35.235Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 233,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "post": 99,
+    "nomination": null,
+    "created_at": "2025-06-11T14:21:16.902Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 234,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "post": 98,
+    "nomination": null,
+    "created_at": "2025-06-11T14:21:19.441Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 235,
+  "fields": {
+    "user": [
+      "alice"
+    ],
+    "post": 95,
+    "nomination": null,
+    "created_at": "2025-06-11T14:21:21.041Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 236,
+  "fields": {
+    "user": [
+      "bob"
+    ],
+    "post": 98,
+    "nomination": null,
+    "created_at": "2025-06-11T14:25:52.921Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 237,
+  "fields": {
+    "user": [
+      "bob"
+    ],
+    "post": 46,
+    "nomination": null,
+    "created_at": "2025-06-11T14:26:18.561Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 238,
+  "fields": {
+    "user": [
+      "leo"
+    ],
+    "post": 98,
+    "nomination": null,
+    "created_at": "2025-06-11T14:28:23.123Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 239,
+  "fields": {
+    "user": [
+      "charlie"
+    ],
+    "post": 46,
+    "nomination": null,
+    "created_at": "2025-06-11T14:33:07.097Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 240,
+  "fields": {
+    "user": [
+      "Nutzer123"
+    ],
+    "post": 99,
+    "nomination": null,
+    "created_at": "2025-06-22T00:27:30.483Z"
+  }
+},
+{
+  "model": "likes.like",
+  "pk": 242,
+  "fields": {
+    "user": [
+      "mark"
+    ],
+    "post": 99,
+    "nomination": null,
+    "created_at": "2025-08-10T07:11:33.374Z"
+  }
+}
+]

@@ -177,7 +177,6 @@ REST_AUTH_SERIALIZERS = {
 CORS_ALLOWED_ORIGINS = [
     os.environ.get('CLIENT_ORIGIN', 'http://localhost:3000'),
     'http://localhost:3000',
-    'https://celebrateit-frontend.herokuapp.com',
 ]
 CORS_ALLOW_CREDENTIALS = True
 CSRF_COOKIE_SECURE = False

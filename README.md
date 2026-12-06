@@ -45,7 +45,9 @@
    - [7.2 Frontend Deployment](#72-frontend-deployment-static-build-integration)
    - [7.3 Forking and Cloning](#73-forking-and-cloning)
 
-8. [Credits](#8-credit)
+8. [Restoring the Project](#8-restoring-the-project)
+
+9. [Credits](#9-credit)
    - [Content & Resources](#content--resources)
    - [Acknowledgements](#acknowledgements)
 
@@ -1904,7 +1906,20 @@ This setup keeps secrets out of version control and ensures the app runs securel
 
 ---
 
-## 8. Credit
+## 8. Restoring the Project
+
+The live deployment has been taken offline. To run or redeploy the project with its original content:
+
+1. Copy `env.example.py` to `env.py` and fill in the values (database URL, secret key, Cloudinary URL, allowed hosts, client origin).
+2. Install dependencies: `pip install -r requirements.txt`
+3. Apply migrations: `python manage.py migrate`
+4. Load the sample data: `python manage.py loaddata fixtures/celebrateit_data.json`
+
+The fixture contains the demo users, profiles, posts, nominations, comments, likes, tags and departments. Images are hosted on Cloudinary and are referenced by the fixture, so the same Cloudinary account is required for them to display.
+
+---
+
+## 9. Credit
 
 ### **Content & Resources**
 
