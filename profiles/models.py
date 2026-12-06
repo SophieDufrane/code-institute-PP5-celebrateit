@@ -55,11 +55,12 @@ class UserProfile(models.Model):
         return self.user.username
 
 
-def create_user_profile(sender, instance, created, **kwargs):
+def create_user_profile(sender, instance, created, raw=False, **kwargs):
     """
     Creates a UserProfile whenever a new User instance is created.
+    Skipped when loading fixtures (raw=True).
     """
-    if created:
+    if created and not raw:
         UserProfile.objects.create(user=instance)
 
 
